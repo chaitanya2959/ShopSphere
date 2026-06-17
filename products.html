@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products | ShopSphere</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">ShopSphere</a>
+            <div class="search-container">
+                <input type="text" class="search-input" id="page-search" placeholder="Search for products...">
+            </div>
+            <ul class="nav-links">
+                <li><a href="products.html" class="nav-link active">Shop</a></li>
+                <li><a href="cart.html" class="nav-link cart-icon-container">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a></li>
+                <li><a href="#" class="nav-link"><i class="fas fa-user"></i> Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container" style="margin-top: 40px;">
+        <div style="display: flex; flex-wrap: wrap; gap: 40px;">
+            <!-- Filters Sidebar -->
+            <aside style="flex: 0 0 250px;">
+                <div style="background: white; padding: 25px; border-radius: 12px; box-shadow: var(--shadow-sm); position: sticky; top: 100px;">
+                    <h3 style="margin-bottom: 20px;">Filters</h3>
+                    
+                    <div style="margin-bottom: 25px;">
+                        <h4 style="font-size: 0.9rem; color: var(--text-muted); text-transform: uppercase; margin-bottom: 15px;">Category</h4>
+                        <ul id="category-filters">
+                            <li style="margin-bottom: 10px;"><label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="radio" name="category" value="all" checked> All Categories</label></li>
+                            <li style="margin-bottom: 10px;"><label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="radio" name="category" value="Electronics"> Electronics</label></li>
+                            <li style="margin-bottom: 10px;"><label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="radio" name="category" value="Fashion"> Fashion</label></li>
+                            <li style="margin-bottom: 10px;"><label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="radio" name="category" value="Home"> Home Essentials</label></li>
+                        </ul>
+                    </div>
+
+                    <div style="margin-bottom: 25px;">
+                        <h4 style="font-size: 0.9rem; color: var(--text-muted); text-transform: uppercase; margin-bottom: 15px;">Sort By</h4>
+                        <select id="sort-by" style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid var(--border-color);">
+                            <option value="default">Featured</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="rating">Top Rated</option>
+                        </select>
+                    </div>
+
+                    <button id="clear-filters" class="btn btn-outline" style="width: 100%; padding: 8px;">Clear All</button>
+                </div>
+            </aside>
+
+            <!-- Products Content -->
+            <section style="flex: 1;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                    <h2 id="results-count">Showing all products</h2>
+                </div>
+                
+                <div id="products-list" class="products-grid">
+                    <!-- Products will be injected by JS -->
+                </div>
+
+                <!-- No Results Message -->
+                <div id="no-results" style="display: none; text-align: center; padding: 60px 0;">
+                    <i class="fas fa-search" style="font-size: 4rem; color: var(--border-color); margin-bottom: 20px;"></i>
+                    <h3>No products found</h3>
+                    <p>Try adjusting your search or filters to find what you're looking for.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo" style="color: white; margin-bottom: 20px;">ShopSphere</div>
+                    <p style="color: #9ca3af;">Premium shopping experience at your fingertips.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Help</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 ShopSphere E-commerce.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>

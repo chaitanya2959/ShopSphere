@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopSphere | Your Premium Shopping Destination</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">ShopSphere</a>
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search for products, brands and more...">
+            </div>
+            <ul class="nav-links">
+                <li><a href="products.html" class="nav-link">Shop</a></li>
+                <li><a href="cart.html" class="nav-link cart-icon-container">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a></li>
+                <li><a href="#" class="nav-link"><i class="fas fa-user"></i> Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600&q=80'); background-size: cover; background-position: center; height: 500px; display: flex; align-items: center; color: white; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 3.5rem; margin-bottom: 20px;">Upgrade Your Lifestyle</h1>
+            <p style="font-size: 1.2rem; margin-bottom: 30px; max-width: 600px; margin-inline: auto;">Discover the latest trends in electronics, fashion, and home essentials with ShopSphere's curated collection.</p>
+            <a href="products.html" class="btn btn-primary" style="padding: 15px 40px; font-size: 1.1rem;">Shop Now</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Featured Categories -->
+        <section style="margin-top: 60px;">
+            <h2 style="font-size: 2rem; margin-bottom: 30px; text-align: center;">Shop by Category</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+                <a href="products.html?category=Electronics" style="background: #e0e7ff; padding: 40px; border-radius: 15px; text-align: center; transition: var(--transition);" class="category-card">
+                    <i class="fas fa-laptop" style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 15px;"></i>
+                    <h3 style="color: var(--text-main);">Electronics</h3>
+                </a>
+                <a href="products.html?category=Fashion" style="background: #fef3c7; padding: 40px; border-radius: 15px; text-align: center; transition: var(--transition);" class="category-card">
+                    <i class="fas fa-tshirt" style="font-size: 2.5rem; color: #d97706; margin-bottom: 15px;"></i>
+                    <h3 style="color: var(--text-main);">Fashion</h3>
+                </a>
+                <a href="products.html?category=Home" style="background: #d1fae5; padding: 40px; border-radius: 15px; text-align: center; transition: var(--transition);" class="category-card">
+                    <i class="fas fa-home" style="font-size: 2.5rem; color: #059669; margin-bottom: 15px;"></i>
+                    <h3 style="color: var(--text-main);">Home</h3>
+                </a>
+            </div>
+        </section>
+
+        <!-- Trending Products -->
+        <section style="margin-top: 80px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px;">
+                <h2 style="font-size: 2rem;">Trending Products</h2>
+                <a href="products.html" style="color: var(--primary-color); font-weight: 600;">View All <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div id="trending-products" class="products-grid">
+                <!-- Products will be injected by JS -->
+            </div>
+        </section>
+
+        <!-- Discount Banner -->
+        <section style="margin-top: 80px; background: var(--primary-color); border-radius: 20px; padding: 60px; color: white; display: flex; align-items: center; justify-content: space-between; overflow: hidden; position: relative;">
+            <div>
+                <span style="background: rgba(255,255,255,0.2); padding: 5px 15px; border-radius: 20px; font-size: 0.9rem; font-weight: 600;">Limited Time Offer</span>
+                <h2 style="font-size: 3rem; margin: 20px 0;">Season Sale: Up to 50% Off</h2>
+                <p style="font-size: 1.1rem; margin-bottom: 30px;">Don't miss out on our biggest sale of the year on all premium electronics.</p>
+                <a href="products.html" class="btn" style="background: white; color: var(--primary-color);">Grab Deals Now</a>
+            </div>
+            <div style="display: none; @media (min-width: 992px) { display: block; }">
+                <i class="fas fa-tags" style="font-size: 15rem; opacity: 0.1; position: absolute; right: -20px; top: 50%; transform: translateY(-50%);"></i>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo" style="color: white; margin-bottom: 20px;">ShopSphere</div>
+                    <p style="color: #9ca3af; margin-bottom: 20px;">Your one-stop destination for premium products. Quality and trust delivered to your doorstep.</p>
+                    <div style="display: flex; gap: 15px;">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Shop</a></li>
+                        <li><a href="cart.html">My Cart</a></li>
+                        <li><a href="checkout.html">Checkout</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html?category=Electronics">Electronics</a></li>
+                        <li><a href="products.html?category=Fashion">Fashion</a></li>
+                        <li><a href="products.html?category=Home">Home Essentials</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> support@shopsphere.com</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Commerce St, Tech City</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 ShopSphere E-commerce. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

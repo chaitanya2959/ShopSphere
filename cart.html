@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Shopping Cart | ShopSphere</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">ShopSphere</a>
+            <ul class="nav-links">
+                <li><a href="products.html" class="nav-link">Shop</a></li>
+                <li><a href="cart.html" class="nav-link active cart-icon-container">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container" style="margin-top: 40px;">
+        <h1 style="margin-bottom: 30px;">Shopping Cart</h1>
+
+        <div id="cart-content" style="display: flex; flex-wrap: wrap; gap: 40px;">
+            <!-- Cart Items -->
+            <div style="flex: 1; min-width: 300px;">
+                <div id="cart-items-list" style="background: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-sm);">
+                    <!-- Items will be injected by JS -->
+                </div>
+                
+                <div id="empty-cart-msg" style="display: none; text-align: center; padding: 60px 20px; background: white; border-radius: 12px;">
+                    <i class="fas fa-shopping-basket" style="font-size: 4rem; color: var(--border-color); margin-bottom: 20px;"></i>
+                    <h2>Your cart is empty</h2>
+                    <p style="margin: 15px 0 25px;">Looks like you haven't added anything to your cart yet.</p>
+                    <a href="products.html" class="btn btn-primary">Start Shopping</a>
+                </div>
+            </div>
+
+            <!-- Order Summary -->
+            <aside id="cart-summary" style="flex: 0 0 350px; display: none;">
+                <div style="background: white; padding: 30px; border-radius: 12px; box-shadow: var(--shadow-sm); position: sticky; top: 100px;">
+                    <h3 style="margin-bottom: 20px; border-bottom: 1px solid var(--border-color); padding-bottom: 15px;">Order Summary</h3>
+                    
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 15px;">
+                        <span>Subtotal</span>
+                        <span id="subtotal-amount">$0.00</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 15px;">
+                        <span>Shipping</span>
+                        <span style="color: var(--success); font-weight: 600;">FREE</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 15px;">
+                        <span>Tax (Estimated)</span>
+                        <span id="tax-amount">$0.00</span>
+                    </div>
+                    
+                    <div style="display: flex; justify-content: space-between; margin-top: 20px; padding-top: 20px; border-top: 2px solid var(--border-color); font-size: 1.2rem; font-weight: 800;">
+                        <span>Total</span>
+                        <span id="total-amount" style="color: var(--primary-color);">$0.00</span>
+                    </div>
+
+                    <a href="checkout.html" class="btn btn-primary" style="width: 100%; margin-top: 30px; padding: 15px;">Proceed to Checkout</a>
+                    
+                    <div style="margin-top: 20px; text-align: center;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal" style="height: 20px; display: inline-block; margin: 0 10px;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa" style="height: 15px; display: inline-block; margin: 0 10px;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard" style="height: 20px; display: inline-block; margin: 0 10px;">
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
